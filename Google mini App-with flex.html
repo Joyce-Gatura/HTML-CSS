@@ -4,54 +4,10 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Google-Mini-Page</title>
-  <link rel="stylesheet" href="style.css">
 
-</head>
+  <style>
 
-<body>
-  <div class="container">
-
-      <div class="googlelogo">
-          <img src="G-logo.png"
-      </div>
-
-      <div class="surthar">
-        <p>Ranesh <p>
-          <p>Suthar</p>
-      </div>
-      <div class="designer">
-        <p>Designer. Engineer</p>
-      </div>
-      <div class="handles">
-        <img src="fblogo.png" class="fblogo" alt="">
-        <img src="Xlogo.png" class="xlogo" alt="">
-        <img src="instalogo.jpg" class="instalogo" alt="">
-
-
-      </div>
-      <div>
-        <input type="text" class="addme" value=" Add me to search">
-      </div>
-
-  </div>
-</body>
-
-</html>
-
-
-
-
-
-
-/*style.css*/
-
-
-
-
-body{
+    body{
     background-color:#D8E5F6;
     width: 100vw;
     height: 100vh;
@@ -89,11 +45,12 @@ body{
     margin-top: -25px;
     column-gap: 3px;
     position: absolute;
+    font-weight: 600;
     top:50%;
     left:50%;
     transform: translate(-50%, -50%);
-    font-family:Roboto Condensed;
-    font-size: 24px;
+    font-family:arial;
+    font-size: 20px;
     
     
  }
@@ -106,10 +63,11 @@ body{
     position: absolute;
     opacity:0.5;
     font-size: small;
+    font-weight:600;
     top:50%;
     left:50%;
     transform: translate(-50%, -50%);
-    font-family: Roboto;
+    font-family: arial;
 
     
  }
@@ -129,7 +87,7 @@ body{
 
 
     .fblogo{
-        width: 30px;
+        width: 35px;
         
     }
     .xlogo{
@@ -165,10 +123,56 @@ body{
     top:50%;
     left:50%;
     transform: translate(-50%, -50%);
-    font-family: Roboto;
+    font-family: arial;
     font-weight: 400;
     font-size: 2ch;
     border-color:white;
     opacity: 0.9;
    
  }
+
+
+
+  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google-Mini-Page</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <div class="container">
+
+      <div class="googlelogo">
+          <img src="public/google.jpeg"
+      </div>
+
+      <div class="surthar">
+        <p>Joyce <p>
+          <p>Gatura</p>
+      </div>
+      <div class="designer">
+        <p>Software Engineer</p>
+      </div>
+      <div class="handles">
+        <img src="public/fbk.png" class="fblogo" alt="">
+        <img src="public/x.png" class="xlogo" alt="">
+        <img src="public/ig.jpeg" class="instalogo" alt="">
+
+
+      </div>
+      <div>
+        <input type="text" class="addme" value=" Add me to search">
+      </div>
+
+  </div>
+</body>
+
+</html>
+
+
+
+
+
+
